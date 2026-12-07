@@ -1,3 +1,5 @@
+(use ama code instead)
+
 # ⚡ cb — Cline Headless Clipboard Bridge
 
 Zero-dependency OpenAI-compatible clipboard bridge and XML multi-tool batch compiler for Cline in GitHub Codespaces. Automatically fetches the latest rules from `AMAMazing/cline-x/main/unified_rules.txt`.
